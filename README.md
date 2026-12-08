@@ -99,8 +99,7 @@ slow-tourism-bi-thesis/
 ├── docs/
 │   └── Beyond_Mass_Tourism_Thesis.pdf   # Full Master's Thesis (NOVA IMS, 2026)
 ├── notebooks/
-│   └── slow_tourism_analysis.ipynb  # Clean, documented Python analysis pipeline
-├── powerbi/                         # (Optional) Power BI .pbix dashboard file
+│   └── slow_and_sustainable_tourism_analysis.ipynb  # Clean, documented Python analysis pipeline
 ├── requirements.txt
 └── README.md
 ```
